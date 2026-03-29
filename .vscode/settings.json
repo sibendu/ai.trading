@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd c:\\\\workspace\\\\AI\\\\ai\\.trading; python -c \"\nimport csv\n\n# Build lookup from codes_master: both CODE and ICICI_CODE -> COMPANY_NAME\ncode_to_company = \\{\\}\nicici_to_company = \\{\\}\nwith open\\('codes_master\\.csv', encoding='utf-8-sig'\\) as f:\n    for row in csv\\.DictReader\\(f\\):\n        code_to_company\\[row\\['CODE'\\]\\.strip\\(\\)\\] = row\\['COMPANY_NAME'\\]\\.strip\\(\\)\n        icici_to_company\\[row\\['ICICI_CODE'\\]\\.strip\\(\\)\\] = row\\['COMPANY_NAME'\\]\\.strip\\(\\)\n\n# Read trades, append COMPANY column\nrows = \\[\\]\nmissing = set\\(\\)\nwith open\\('trades\\.csv', encoding='utf-8-sig'\\) as f:\n    reader = csv\\.reader\\(f\\)\n    header = next\\(reader\\)\n    header\\.append\\('COMPANY'\\)\n    rows\\.append\\(header\\)\n    for r in reader:\n        code = r\\[4\\]\\.strip\\(\\)\n        company = code_to_company\\.get\\(code\\) or icici_to_company\\.get\\(code\\) or ''\n        if not company:\n            missing\\.add\\(code\\)\n        r\\.append\\(company\\)\n        rows\\.append\\(r\\)\n\n# Write back\nwith open\\('trades\\.csv', 'w', newline='', encoding='utf-8-sig'\\) as f:\n    writer = csv\\.writer\\(f\\)\n    writer\\.writerows\\(rows\\)\n\nprint\\(f'Done\\. \\{len\\(rows\\)-1\\} trades updated\\.'\\)\nif missing:\n    print\\(f'Codes not found in master: \\{sorted\\(missing\\)\\}'\\)\n\"\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/workspace/AI/ai.trading/\"*.csv)",
+      "Bash(ls \"C:/workspace/AI/ai.trading/data/\"*.csv)",
+      "Bash(ls \"C:/workspace/AI/ai.trading/\"*.db)",
+      "Bash(sqlite3:*)",
+      "Bash(python import_data.py)",
+      "Bash(python -c \"import py_compile; [py_compile.compile\\(f, doraise=True\\) for f in [''db.py'', ''models.py'', ''import_data.py'', ''app.py'', ''pages/dashboard.py'', ''pages/analytics.py'', ''pages/codes.py'', ''pages/stock_master.py'', ''pages/trades.py'']]\")",
+      "Bash(python -c \"import py_compile; [py_compile.compile\\(f, doraise=True\\) for f in [''app.py'', ''pages/trades.py'']]\")",
+      "Bash(python generate_trades.py)",
+      "Bash(python -c \":*)",
+      "Bash(cd:*)",
+      "Bash(python -c \"import py_compile; [py_compile.compile\\(f, doraise=True\\) for f in [''db.py'', ''models.py'', ''import_data.py'', ''pages/trades.py'']]\")"
+    ]
+  }
+}

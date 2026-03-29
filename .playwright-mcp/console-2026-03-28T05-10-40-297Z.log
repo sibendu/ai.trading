@@ -1,0 +1,55 @@
+[   18180ms] [WARNING] WebSocket onclose @ http://localhost:8501/static/js/index.RuhrnD1v.js:136
+[   18535ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:8501/_stcore/health:0
+[   18535ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:8501/_stcore/host-config:0
+[   99503ms] [WARNING] Unrecognized feature: 'ambient-light-sensor'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99503ms] [WARNING] Unrecognized feature: 'battery'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'document-domain'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'layout-animations'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'legacy-image-formats'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'oversized-images'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'vr'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99504ms] [WARNING] Unrecognized feature: 'wake-lock'. @ http://localhost:8501/static/js/index.RuhrnD1v.js:1
+[   99535ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/index.html?streamlitUrl=http%3A%2F%2Flocalhost%3A8501%2F:0
+[  100523ms] [WARNING] flag allow_unsafe_jscode is on. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100524ms] [WARNING] getRowId was not set. Auto Rows hashes will be used as row ids. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100605ms] [WARNING] AG Grid: As of version 32.2.1, using `rowSelection` with the values "single" or "multiple" has been deprecated. Use the object value instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100606ms] [WARNING] AG Grid: As of v32.2, rowMultiSelectWithClick is deprecated. Use `rowSelection.enableSelectionWithoutKeys` instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100606ms] [WARNING] AG Grid: As of v32.2, suppressRowDeselection is deprecated. Use `rowSelection.enableClickSelection` instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100606ms] [WARNING] AG Grid: As of v32.2, suppressRowClickSelection is deprecated. Use `rowSelection.enableClickSelection` instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100606ms] [WARNING] AG Grid: As of v32.2, groupSelectsChildren is deprecated. Use `rowSelection.groupSelects = "descendants"` instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  100606ms] [WARNING] AG Grid: As of v32.2, groupSelectsFiltered is deprecated. Use `rowSelection.groupSelects = "filteredDescendants"` instead. @ http://localhost:8501/component/st_aggrid.AgGrid.agGrid/static/js/main.f4bb7ae6.js:1
+[  460576ms] [WARNING] WebSocket onclose @ http://localhost:8501/static/js/index.RuhrnD1v.js:136
+[  461056ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:8501/_stcore/health:0
+[  461056ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:8501/_stcore/host-config:0
+[  463496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  463497ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  463772ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  466040ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  466059ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  466459ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  468393ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  469372ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  472056ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  472057ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  472057ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  472058ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  476401ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  476401ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  476401ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  476426ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  480754ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  480755ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  480755ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  480783ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  485128ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  485128ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  485128ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  485129ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  489486ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  489487ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  489487ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  489487ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0
+[  493840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/health:0
+[  493840ms] [ERROR] Client Error in reaching server endpoint - No response received when attempting to reach /_stcore/health @ http://localhost:8501/static/js/index.RuhrnD1v.js:134
+[  493840ms] [ERROR] Is Streamlit still running? If you accidentally stopped Streamlit, just restart it in your terminal: @ http://localhost:8501/static/js/index.RuhrnD1v.js:140
+[  493840ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8501/_stcore/host-config:0

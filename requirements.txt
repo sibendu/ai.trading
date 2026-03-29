@@ -1,0 +1,9 @@
+streamlit
+streamlit-aggrid
+plotly
+yfinance
+pandas
+ta
+pandas_ta
+ipython
+jupyter
